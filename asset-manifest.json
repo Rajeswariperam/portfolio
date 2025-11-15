@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.9a21f5b9.css",
+    "main.js": "/portfolio/static/js/main.56770772.js",
+    "static/media/thrishabg.png": "/portfolio/static/media/thrishabg.6932af708ba708d1d993.png",
+    "static/media/gptc.jpg": "/portfolio/static/media/gptc.d87396c0509c829f5463.jpg",
+    "index.html": "/portfolio/index.html",
+    "main.9a21f5b9.css.map": "/portfolio/static/css/main.9a21f5b9.css.map",
+    "main.56770772.js.map": "/portfolio/static/js/main.56770772.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9a21f5b9.css",
+    "static/js/main.56770772.js"
+  ]
+}
